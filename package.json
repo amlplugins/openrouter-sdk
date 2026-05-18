@@ -1,0 +1,43 @@
+{
+  "name": "@amlplugins/openrouter-sdk",
+  "version": "0.0.1",
+  "description": "Native @openrouter/sdk SDK re-exported under the @amlplugins namespace — OpenRouter SDK — unified type-safe gateway to 300+ LLMs (GPT, Claude, Gemini, Llama, DeepSeek, Mistral, Qwen) with auto-routing.",
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": "./dist/index.js",
+      "types": "./dist/index.d.ts"
+    }
+  },
+  "files": [
+    "dist",
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "prepublishOnly": "npm run build"
+  },
+  "dependencies": {
+    "@openrouter/sdk": "^0.12.35"
+  },
+  "devDependencies": {
+    "typescript": "^5.6.0",
+    "@types/node": "^22.0.0"
+  },
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com",
+    "access": "public"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/amlplugins/openrouter-sdk.git"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "license": "MIT"
+}
